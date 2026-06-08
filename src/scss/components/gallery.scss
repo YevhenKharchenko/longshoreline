@@ -11,7 +11,7 @@
   overflow: hidden;
 
   @include media(desktop) {
-    padding-top: 160px;
+    padding-top: 150px;
     max-width: 1440px;
   }
 }
@@ -42,6 +42,10 @@
 
 .gallery-swiper-wrapper {
   @include media(desktop) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
   }
 }
 
